@@ -1,0 +1,55 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+node_modules/
+dist/
+outputs/
+uploads/
+models/
+checkpoints/
+*.wav
+*.mp3
+*.m4a
+*.safetensors
+*.pt
+*.log
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Node.js
+node_modules/
+dist/
+
+# Private data
+uploads/
+outputs/
+models/
+checkpoints/
+.env
+.env.*
+*.pem
+*.key
+
+# Audio and model files
+*.wav
+*.mp3
+*.m4a
+*.ogg
+*.webm
+*.aac
+*.safetensors
+*.pt
+*.bin
+
+# Temporary files
+*.log
+*.bak
+.DS_Store
