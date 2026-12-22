@@ -79,7 +79,7 @@ export default function Recorder({
 
         const file = new File(
           chunks,
-          `voxshift_recording.${ext}`,
+          `voiceshift_recording.${ext}`,
           { type }
         );
 

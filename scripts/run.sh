@@ -6,11 +6,11 @@ cd "$ROOT"
 
 source .venv/bin/activate
 
-echo "Starting VoxShift..."
+echo "Starting VoiceShift..."
 
 python -m uvicorn backend.main:app \
   --host 127.0.0.1 \
-  --port 8000 > voxshift-backend.log 2>&1 &
+  --port 8000 > voiceshift-backend.log 2>&1 &
 
 BACKEND_PID=$!
 
@@ -31,7 +31,7 @@ for i in {1..30}; do
     fi
 
     if ! kill -0 "$BACKEND_PID" 2>/dev/null; then
-        cat voxshift-backend.log
+        cat voiceshift-backend.log
         exit 1
     fi
 
@@ -40,7 +40,7 @@ done
 
 if [ "$READY" != "1" ]; then
     echo "Backend failed to start."
-    cat voxshift-backend.log
+    cat voiceshift-backend.log
     exit 1
 fi
 

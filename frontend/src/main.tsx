@@ -132,7 +132,7 @@ function App() {
       <aside>
         <div className="brand">
           <div className="logo">V</div>
-          <h1>Vox<span>Shift</span></h1>
+          <h1>Voice<span>Shift</span></h1>
         </div>
 
         <nav>
@@ -279,7 +279,7 @@ function App() {
               <>
                 <audio controls src={output} />
                 <a className="download" href={output}
-                  download={`voxshift_${mode}.wav`}>
+                  download={`voiceshift_${mode}.wav`}>
                   Download WAV
                 </a>
               </>

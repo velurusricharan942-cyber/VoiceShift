@@ -41,5 +41,5 @@ if [ ! -f models/ggml-base.en.bin ]; then
     mv models/ggml-base.en.bin.tmp models/ggml-base.en.bin
 fi
 
-echo "VoxShift installation complete."
+echo "VoiceShift installation complete."
 echo "Run: ./scripts/run.sh"

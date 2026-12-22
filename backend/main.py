@@ -8,12 +8,12 @@ from backend.engines.tts import tts_engine, VOICES
 
 
 app = FastAPI(
-    title="VoxShift API",
+    title="VoiceShift API",
     description="On-device AI voice generation engine",
     version="0.1.0"
 )
 
-logger = logging.getLogger("voxshift")
+logger = logging.getLogger("voiceshift")
 
 
 class SpeechRequest(BaseModel):
@@ -25,7 +25,7 @@ class SpeechRequest(BaseModel):
 @app.get("/")
 def home():
     return {
-        "project": "VoxShift",
+        "project": "VoiceShift",
         "version": "0.1.0",
         "status": "running"
     }
@@ -74,7 +74,7 @@ def generate_speech(request: SpeechRequest):
             media_type="audio/wav",
             headers={
                 "Content-Disposition":
-                    'attachment; filename="voxshift.wav"'
+                    'attachment; filename="voiceshift.wav"'
             }
         )
 
@@ -200,7 +200,7 @@ def clone_voice(
             media_type="audio/wav",
             headers={
                 "Content-Disposition":
-                    'attachment; filename="voxshift_clone.wav"'
+                    'attachment; filename="voiceshift_clone.wav"'
             }
         )
 
@@ -282,7 +282,7 @@ def transform_voice(
         )
 
     response.headers["Content-Disposition"] = (
-        'attachment; filename="voxshift_transformed.wav"'
+        'attachment; filename="voiceshift_transformed.wav"'
     )
 
     return response

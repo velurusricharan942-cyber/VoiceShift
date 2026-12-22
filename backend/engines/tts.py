@@ -17,7 +17,7 @@ VOICES = {
 }
 
 
-class VoxShiftTTS:
+class VoiceShiftTTS:
 
     def __init__(self):
         self.model = None
@@ -28,7 +28,7 @@ class VoxShiftTTS:
         with self.lock:
 
             if self.model is None:
-                print("Loading VoxShift TTS engine...")
+                print("Loading VoiceShift TTS engine...")
 
                 self.model = load_model(
                     "mlx-community/Kokoro-82M-bf16"
@@ -70,4 +70,4 @@ class VoxShiftTTS:
             return buffer.getvalue()
 
 
-tts_engine = VoxShiftTTS()
+tts_engine = VoiceShiftTTS()

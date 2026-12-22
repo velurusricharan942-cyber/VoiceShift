@@ -5,7 +5,7 @@ from scipy.io.wavfile import write
 from mlx_audio.tts.utils import load_model
 
 
-print("Starting VoxShift voice cloning engine...")
+print("Starting VoiceShift voice cloning engine...")
 
 model = load_model(
     "mlx-community/Qwen3-TTS-12Hz-0.6B-Base-4bit"
@@ -15,14 +15,14 @@ print("Voice cloning model loaded.")
 
 reference_text = (
     "Hello, my name is Charan. "
-    "I am developing VoxShift, an artificial "
+    "I am developing VoiceShift, an artificial "
     "intelligence application for voice "
     "generation and transformation."
 )
 
 target_text = (
     "This is my artificial intelligence generated voice. "
-    "VoxShift is running locally on my MacBook."
+    "VoiceShift is running locally on my MacBook."
 )
 
 chunks = []

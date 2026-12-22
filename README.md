@@ -1,8 +1,8 @@
-# VoxShift
+# VoiceShift
 
 **Your Voice. Reimagined.**
 
-VoxShift is a local AI-powered voice studio optimized for Apple
+VoiceShift is a local AI-powered voice studio optimized for Apple
 Silicon. It combines text-to-speech, custom voice cloning and
 audio-to-audio voice transformation in a web-based application.
 
@@ -65,15 +65,15 @@ and a 256 GB SSD.
 
 Clone the repository and enter the project directory:
 
-    git clone https://github.com/velurusricharan942-cyber/voxshift.git
-    cd voxshift
+    git clone https://github.com/velurusricharan942-cyber/voiceshift.git
+    cd voiceshift
 
 Install the application dependencies:
 
     chmod +x scripts/setup.sh
     ./scripts/setup.sh
 
-## Running VoxShift
+## Running VoiceShift
 
     chmod +x scripts/run.sh
     ./scripts/run.sh
@@ -118,7 +118,7 @@ from this repository.
 
 ## Acknowledgments
 
-VoxShift is an independently implemented Apple Silicon-focused
+VoiceShift is an independently implemented Apple Silicon-focused
 voice studio inspired by the functionality of AudioNova.
 
 - AudioNova:
